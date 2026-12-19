@@ -14,23 +14,28 @@ This repo contains:
 
 ## Project structure
 
-├── dns_channel/ # Part 1 — DNS exfiltration channel
-├── icmp_channel/ # Part 2 — ICMP exfiltration channel
-├── https_channel/ # Part 3 — HTTPS exfiltration channel
+```
+.
+├── dns_channel/              # Part 1 — DNS exfiltration channel
+├── icmp_channel/             # Part 2 — ICMP exfiltration channel
+├── https_channel/            # Part 3 — HTTPS exfiltration channel
 ├── generate_synthetic_data.py # Part 4 — synthetic data generator
-├── encoder.py # Part 5 — payload encoding (rev 2)
-├── test_dns.py / test_icmp.py / test_https.py
-├── tests/test_encoder.py # pytest suite for Part 5
-├── integration_test.py # Part 7 — cross-channel integration test
-├── fixtures/ # Fixed test inputs (small / medium / large)
-├── data/ # Synthetic dataset directory
-├── traffic-analysis/ # Part 6 — analysis scripts, reports, charts
-├── blue-team/ # Zeek detection rules + ATT&CK layer
-├── config.py # Shared configuration (bind address, IPs, ports)
-├── encoding_spec.md # Payload encoding specification (rev 2)
-├── overhead_report.md # Encoding overhead report (measured)
-├── REV2_CHANGES.md # Summary of Revision 2 changes
+├── encoder.py                # Part 5 — payload encoding (rev 2)
+├── test_dns.py
+├── test_icmp.py
+├── test_https.py
+├── tests/test_encoder.py     # pytest suite for Part 5
+├── integration_test.py       # Part 7 — cross-channel integration test
+├── fixtures/                 # Fixed test inputs (small / medium / large)
+├── data/                     # Synthetic dataset directory
+├── traffic-analysis/         # Part 6 — analysis scripts, reports, charts
+├── blue-team/                # Zeek detection rules + ATT&CK layer
+├── config.py                 # Shared configuration
+├── encoding_spec.md          # Payload encoding specification (rev 2)
+├── overhead_report.md        # Encoding overhead report (measured)
+├── REV2_CHANGES.md           # Summary of Revision 2 changes
 └── requirements.txt
+```
 
 
 ---
