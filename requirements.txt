@@ -1,0 +1,7 @@
+# Runtime + test dependencies for the covert-channels lab.
+# Install with:  pip install -r requirements.txt
+requests>=2.31
+cryptography>=42.0      # self-signed TLS cert for the HTTPS channel
+scapy>=2.5              # ICMP channel packet build + pcap read/write
+faker>=24.0             # synthetic data generator (Part 4)
+pytest>=8.0             # test suite (tests/)

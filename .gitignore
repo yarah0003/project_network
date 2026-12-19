@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and captures
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temp
+tmp_one/
+_smoke.py
